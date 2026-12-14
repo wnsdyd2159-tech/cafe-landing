@@ -30,3 +30,5 @@ footer { text-align: center; padding: 24px; background: #3b2a20; color: #d9c7b4;
   .hero h1 { font-size: 1.9rem; }
   .nav a { margin-left: 12px; }
 }
+
+.top-banner { text-align: center; padding: 8px; background: #3b2a20; color: #fff; font-size: .9rem; }
